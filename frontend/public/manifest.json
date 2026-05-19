@@ -1,0 +1,16 @@
+{
+  "name": "VIDYASAMAY",
+  "short_name": "VidyaSamay",
+  "description": "NEP 2020 Smart Timetable & Academic ERP",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
